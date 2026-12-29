@@ -8,5 +8,7 @@ export default {
     extend: {},
   },
   plugins: [],
-  future: {},
+  future: {
+    jsxColors: true,
+  },
 }
