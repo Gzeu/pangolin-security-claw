@@ -11,7 +11,4 @@ export default {
   future: {
     jsxColors: true,
   },
-  experimental: {
-    optimistic: true,
-  },
 }
