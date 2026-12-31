@@ -11,4 +11,7 @@ export default {
   future: {
     jsxColors: true,
   },
+  corePlugins: {
+    preflight: true,
+  },
 }
