@@ -14,5 +14,5 @@ export default {
   corePlugins: {
     preflight: true,
   },
-  important: true,
+  important: '#root',
 }
